@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>جمع‌آوری محصول آمازون</h1>
+  <button id="add" class="primary">➕ افزودن این صفحه به لیست</button>
+  <div class="hint">میانبر بدون باز کردن پاپ‌آپ: <b dir="ltr">Alt + Shift + A</b></div>
+  <div id="status"></div>
+
+  <div class="bar">
+    <span id="count">۰ ردیف</span>
+    <span>
+      <button id="download">⬇ دانلود برای Excel</button>
+      <button id="clear" class="danger">🗑 پاک کردن</button>
+    </span>
+  </div>
+
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>برند</th><th>محصول</th><th>نمره</th><th>نظرات</th><th>قیمت</th><th>موجودی</th><th>رقیب</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+
+  <details>
+    <summary>⚙ ارسال خودکار به Google Sheets (اختیاری)</summary>
+    <label><input type="checkbox" id="sheetsOn"> هر بار که اضافه می‌کنم، به Sheets هم بفرست</label>
+    <input type="text" id="sheetsUrl" dir="ltr" placeholder="https://script.google.com/macros/s/.../exec">
+    <button id="saveSettings">ذخیرهٔ تنظیمات</button>
+  </details>
+
+  <script src="shared.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
